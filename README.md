@@ -10,10 +10,12 @@
 
 ## About
 
-**Protocol Buddy** is a React Native mobile application that provides evidence-based health protocols with interactive dosage calculators. The app helps users safely navigate supplement and therapeutic compound dosing with:
+**Protocol Buddy** is a React Native mobile application with health protocols for supplements, diets and exercise, based on published research, with dosage calculators and session timers. It includes:
 
 - **Extensive library of evidence-based health protocols** across 15 categories
 - **Interactive dosage calculators** with weight-based and fixed dosing
+- **Session timers** for protocols you do rather than take, with weekly progress
+- **Cost comparison and supply planner** tools, and a Key Facts summary on every protocol
 - **In-depth guides** with cross-links to related protocols
 - **Protocol stacks** - curated multi-protocol combinations for goals like sleep, longevity, and cognition
 - **AskBuddy AI Q&A** for natural-language protocol questions
