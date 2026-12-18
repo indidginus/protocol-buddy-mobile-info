@@ -39,7 +39,7 @@
 - Search and filter protocols by category
 - Read in-depth guides, each cross-linked to its related protocol
 - Use the in-app FAQ, Privacy Policy and Terms of Service
-- Browse curated protocol stacks (e.g. Sleep Stack, Longevity Stack, Cognitive Stack)
+- Browse curated protocol stacks (e.g. Better Sleep Stack, Longevity Stack, Focus and Memory Stack)
 - Ask AskBuddy natural-language questions about protocols (AI-powered)
 - Responsive UI with light/dark mode support
 
@@ -47,10 +47,9 @@
 
 - **Unlimited protocol access** - no view limits
 - **Saved protocols** - bookmark and manage your favorite protocols
-- **Dosage calculators** - weight-based and liquid dose converters
 - **Calendar integration** - set reminders (once, daily or weekly, cancellable in one tap) and add protocols to Google Calendar or device calendar
 - **AskBuddy beyond the free questions** - fair use applies
-- **Push notifications** - receive reminders directly on your phone for protocol adherence
+- **Reminder notifications** - scheduled on your phone to help you keep to a protocol
 - **Saved protocols page** - organize and access your protocol library
 
 ### Protocol Categories
@@ -106,7 +105,7 @@
 ### Other Features
 
 - **Expo Calendar** - Calendar integration
-- **Expo Notifications** - Push notifications
+- **Expo Notifications** - Scheduled reminders
 - **Expo Font** - Custom fonts (PT Sans)
 
 ## Subscription System
@@ -117,7 +116,7 @@
 
 - 3 protocol detail views and 3 AskBuddy questions (tracked in AsyncStorage on the device)
 - Can browse all protocols
-- Cannot access calculators, reminders, or saved protocols
+- Cannot use reminders, calendar or saved protocols; after the 3 free views, protocol pages need Premium
 
 **Premium Tier:**
 
